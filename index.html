@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AviaFolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+:root{--n:#0A1628;--b:#8CB8D9}
+body{font:16px/1.618 Inter,system-ui,sans-serif;color:var(--n);background:#fff}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:auto;padding-left:24px;padding-right:24px}
+header{position:sticky;top:0;background:var(--n);color:#fff;z-index:2}
+header .w{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding-top:14px;padding-bottom:14px}
+.brand{margin-right:auto;font-size:22px;font-weight:700}
+.brand b,footer b{font-weight:300;color:var(--b)}
+header button{font:inherit;font-size:13px;background:none;border:0;color:#fff;padding:2px 8px;cursor:pointer;border-radius:4px}
+header button[aria-pressed=true]{background:var(--b);color:var(--n)}
+.hero{background:var(--b)}
+.gold{display:grid;grid-template-columns:1.618fr 1fr;gap:42px;align-items:center}
+.hero .w{padding-top:89px;padding-bottom:89px}
+.hero img{width:100%;max-width:380px;justify-self:end;animation:float 7s ease-in-out infinite}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.1;letter-spacing:-.02em;margin-bottom:21px}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.2;margin-bottom:34px}
+h3{font-size:21px;margin-bottom:8px}
+.hero p{font-size:19px;max-width:30em;margin-bottom:34px}
+.btn{display:inline-block;background:var(--n);color:#fff;border:0;padding:13px 34px;font:600 15px Inter,sans-serif;cursor:pointer}
+section{padding-top:89px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:21px}
+article{border-top:3px solid var(--n);background:#f3f7fa;padding:34px 26px;transition:.3s}
+article:hover{background:var(--b);transform:translateY(-4px)}
+em{font-style:normal;font-size:13px;display:block;margin-bottom:34px}
+.feature{background:var(--b);padding:55px 34px}
+.score{display:grid;gap:13px}
+.score div{display:flex;justify-content:space-between;align-items:center;padding:13px 26px;background:var(--n);color:#fff}
+.score div+div{background:#fff;color:var(--n)}
+.score strong{font-size:55px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:13px}
+.dark{background:var(--n);color:#fff;margin-top:89px;padding:89px 0}
+.dark h3{color:var(--b)}
+.dark .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:34px;border-top:1px solid #ffffff33;padding-top:34px}
+form{display:flex;flex-wrap:wrap;gap:10px}
+input{flex:1;min-width:220px;font:inherit;padding:12px;border:1px solid var(--n)}
+footer{background:var(--n);color:#fff;margin-top:89px;padding:34px 0}
+footer .w{display:flex;flex-wrap:wrap;gap:13px;justify-content:space-between}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:700px){.gold{grid-template-columns:1fr}.hero .w{padding-top:55px;padding-bottom:55px}.hero img{justify-self:center;max-width:240px;order:-1}}
+</style>
+</head>
+<body>
+<header>
+  <div class="w">
+    <a class="brand" href="#">Avia<b>Folio</b></a>
+    <a href="#topics" data-i="6">Konular</a>
+    <a href="#insights" data-i="7">Analizler</a>
+    <a href="#about" data-i="8">Hakkımızda</a>
+    <a href="#news" data-i="9">Bülten</a>
+    <span>
+      <button data-l="0">TR</button>
+      <button data-l="1">EN</button>
+      <button data-l="2">FR</button>
+    </span>
+  </div>
+</header>
+<div class="hero">
+  <div class="w gold">
+    <div>
+      <h1 data-i="10">Havacılığa verilerle bakın.</h1>
+      <p data-i="11">Dağınık raporları sade, anlaşılır ve kaynaklı içeriklere dönüştürüyoruz.</p>
+      <a class="btn" href="#topics" data-i="12">Keşfet</a>
+    </div>
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAGQCAYAAAB29rNUAACcCUlEQVR42u29f2xcx5Uu+DFpbVoTCmlhqBlqQ+1QL9QbCkNj6A2N0BgKoTHSi4zIL9JG3sgv8o6EKIiMyIiMyIiMyIiMyLCCyIiMKIi8UWAFUWAZ1sAKrMAaWNkwsAZmNsqaeWbWDMxZd2DmmfPMwJ1n5rnz3DPcP86pudXVdavq9s/b3ecDCJLd996+XbfqfOecOj96/uTPhiEQCAQCgaC5eI8MgUAgEAgEQsACgUAgEAgBCwQCgUAgEAIWCAQCgUAIWCAQCAQCgRCwQCAQCARCwAKBQCAQCISABQKBQCAQAhYIBAKBQAhYIBAIBAKBELBAIBAIBELAAoFAIBAIhIAFAoFAIBACFggEAoFACFggEAgEAoEQsEAgEAgEHYX/H7WzzerYw2aAAAAAAElFTkSuQmCC" alt="AviaFolio">
+  </div>
+</div>
+<main class="w">
+  <section id="topics">
+    <h2 data-i="13">Neyi takip ediyoruz?</h2>
+    <div class="three">
+      <article><em>01</em><h3 data-i="0">Havayolları</h3><p data-i="1">Filolar, trafik ve finansal sonuçlar.</p></article>
+      <article><em>02</em><h3 data-i="2">Havalimanları</h3><p data-i="3">Yolcu, uçuş ve kargo hareketleri.</p></article>
+      <article><em>03</em><h3 data-i="4">Uçaklar ve üreticiler</h3><p data-i="5">Teslimatlar ve muadil model karşılaştırmaları.</p></article>
+    </div>
+  </section>
+  <section id="insights">
+    <h2 data-i="14">Öne çıkan analiz</h2>
+    <div class="feature gold">
+      <div>
+        <h3 data-i="15">2025 teslimatları: Airbus ve Boeing</h3>
+        <details>
+          <summary data-i="16">Model ailelerine göre</summary>
+          <p>Airbus: A320 607 · A220 93 · A350 57 · A330 36<br>Boeing: 737 447 · 787 88 · 777 35 · 767 30</p>
+        </details>
+        <p>
+          <a href="https://www.airbus.com/sites/default/files/2026-01/airbus-reports-793-commercial-aircraft-deliveries-in-2025-12012026.pdf" target="_blank">Airbus ↗</a> ·
+          <a href="https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Fourth-Quarter-Results/default.aspx" target="_blank">Boeing ↗</a>
+        </p>
+      </div>
+      <div class="score">
+        <div>Airbus<strong>793</strong></div>
+        <div>Boeing<strong>600</strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="dark" id="about">
+  <div class="w">
+    <h2 data-i="17">Havacılık verisi herkes için okunabilir olmalı.</h2>
+    <div class="two">
+      <div><h3 data-i="18">Misyonumuz</h3><p data-i="19">Güvenilir kaynaklardaki havacılık verilerini derlemek, sadeleştirmek ve kaynağıyla paylaşmak.</p></div>
+      <div><h3 data-i="20">Vizyonumuz</h3><p data-i="21">Öğrencilerin, profesyonellerin ve meraklıların ilk başvurduğu bağımsız havacılık veri arşivi olmak.</p></div>
+    </div>
+  </div>
+</div>
+<main class="w">
+  <section id="news">
+    <h2 data-i="22">Yeni analizler e-postana gelsin.</h2>
+    <form name="bulten" method="POST" data-netlify="true">
+      <input type="email" name="email" required placeholder="E-mail" aria-label="E-mail">
+      <button class="btn" data-i="23">Abone ol</button>
+    </form>
+  </section>
+</main>
+<footer>
+  <div class="w">
+    <span>Avia<b>Folio</b> © 2026</span>
+    <a href="https://instagram.com/aviafolio">Instagram ↗</a>
+  </div>
+</footer>
+<script>
+const T=[
+  ["Havayolları","Airlines","Compagnies"],
+  ["Filolar, trafik ve finansal sonuçlar.","Fleets, traffic and financial results.","Flottes, trafic et résultats financiers."],
+  ["Havalimanları","Airports","Aéroports"],
+  ["Yolcu, uçuş ve kargo hareketleri.","Passenger, flight and cargo movements.","Passagers, vols et fret."],
+  ["Uçaklar ve üreticiler","Aircraft and makers","Avions et constructeurs"],
+  ["Teslimatlar ve muadil model karşılaştırmaları.","Deliveries and rival model comparisons.","Livraisons et comparatifs de modèles."],
+  ["Konular","Topics","Thèmes"],
+  ["Analizler","Insights","Analyses"],
+  ["Hakkımızda","About","À propos"],
+  ["Bülten","Newsletter","Lettre"],
+  ["Havacılığa verilerle bakın.","See aviation through data.","L’aviation à travers les données."],
+  ["Dağınık raporları sade, anlaşılır ve kaynaklı içeriklere dönüştürüyoruz.","We turn scattered reports into clear, sourced content.","Des rapports dispersés aux contenus clairs et sourcés."],
+  ["Keşfet","Explore","Explorer"],
+  ["Neyi takip ediyoruz?","What we follow","Ce que nous suivons"],
+  ["Öne çıkan analiz","Featured insight","Analyse à la une"],
+  ["2025 teslimatları: Airbus ve Boeing","2025 deliveries: Airbus and Boeing","Livraisons 2025 : Airbus et Boeing"],
+  ["Model ailelerine göre","By aircraft family","Par famille d’avions"],
+  ["Havacılık verisi herkes için okunabilir olmalı.","Aviation data should be readable by everyone.","Les données aéronautiques doivent être lisibles par tous."],
+  ["Misyonumuz","Our mission","Notre mission"],
+  ["Güvenilir kaynaklardaki havacılık verilerini derlemek, sadeleştirmek ve kaynağıyla paylaşmak.","To gather aviation data from reliable sources, simplify it and share it with its source.","Rassembler des données fiables, les simplifier et les partager avec leur source."],
+  ["Vizyonumuz","Our vision","Notre vision"],
+  ["Öğrencilerin, profesyonellerin ve meraklıların ilk başvurduğu bağımsız havacılık veri arşivi olmak.","To become the first independent aviation data archive for students, professionals and enthusiasts.","Devenir l’archive indépendante de référence pour étudiants, professionnels et passionnés."],
+  ["Yeni analizler e-postana gelsin.","Get new insights by email.","Recevez nos analyses par e-mail."],
+  ["Abone ol","Subscribe","S’abonner"]
+],A=s=>document.querySelectorAll(s);
+function L(n){
+  document.documentElement.lang=['tr','en','fr'][n];
+  A('[data-i]').forEach(e=>e.textContent=T[e.dataset.i][n]);
+  A('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==n));
+  try{localStorage.setItem('l',n)}catch(e){}
+}
+A('[data-l]').forEach(b=>b.onclick=()=>L(+b.dataset.l));
+let n=0;try{n=+localStorage.getItem('l')||0}catch(e){}L(n);
+</script>
+</body>
+</html>
